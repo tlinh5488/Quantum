@@ -1,0 +1,108 @@
+52608 diem | w=20 | gap=20 | 5 folds | Nq=[2, 4, 6, 10] | scenarios=['A', 'B'] | epochs=20 | lr=0.0005 | bs=32 | devices=[CudaDevice(id=0)]
+[fold0] train/val/test windows = 36767/5240/10501
+[    176s] f0 s0 A Q2  classic MSE=0.00522 MAE=0.0518 R2=0.7465 (MAE=1.285C)
+[    295s] f0 s0 A Q2  hybrid  MSE=0.01291 MAE=0.0835 R2=0.3737 (MAE=2.070C)
+[    408s] f0 s0 B Q2  classic MSE=0.00555 MAE=0.0528 R2=0.7306 (MAE=1.309C)
+[    535s] f0 s0 B Q2  hybrid  MSE=0.00514 MAE=0.0509 R2=0.7506 (MAE=1.261C)
+[    709s] f0 s0 A Q4  classic MSE=0.00081 MAE=0.0213 R2=0.9608 (MAE=0.529C)
+[    827s] f0 s0 A Q4  hybrid  MSE=0.00213 MAE=0.0369 R2=0.8967 (MAE=0.915C)
+[    938s] f0 s0 B Q4  classic MSE=0.00113 MAE=0.0262 R2=0.9451 (MAE=0.650C)
+[   1098s] f0 s0 B Q4  hybrid  MSE=0.00093 MAE=0.0229 R2=0.9548 (MAE=0.569C)
+[   1269s] f0 s0 A Q6  classic MSE=0.00059 MAE=0.0177 R2=0.9715 (MAE=0.438C)
+[   1411s] f0 s0 A Q6  hybrid  MSE=0.00284 MAE=0.0407 R2=0.8622 (MAE=1.008C)
+[   1532s] f0 s0 B Q6  classic MSE=0.00091 MAE=0.0228 R2=0.9560 (MAE=0.566C)
+[   1828s] f0 s0 B Q6  hybrid  MSE=0.00081 MAE=0.0210 R2=0.9606 (MAE=0.521C)
+[   1988s] f0 s0 A Q10 classic MSE=0.00050 MAE=0.0163 R2=0.9758 (MAE=0.404C)
+[   2166s] f0 s0 A Q10 hybrid  MSE=0.00213 MAE=0.0364 R2=0.8967 (MAE=0.903C)
+[   2293s] f0 s0 B Q10 classic MSE=0.00105 MAE=0.0242 R2=0.9493 (MAE=0.601C)
+[   3092s] f0 s0 B Q10 hybrid  MSE=0.00076 MAE=0.0187 R2=0.9632 (MAE=0.463C)
+[fold1] train/val/test windows = 36727/5240/10501
+[   3250s] f1 s0 A Q2  classic MSE=0.00548 MAE=0.0509 R2=0.6997 (MAE=1.284C)
+[   3356s] f1 s0 A Q2  hybrid  MSE=0.00684 MAE=0.0598 R2=0.6252 (MAE=1.506C)
+[   3466s] f1 s0 B Q2  classic MSE=0.00577 MAE=0.0554 R2=0.6834 (MAE=1.395C)
+[   3591s] f1 s0 B Q2  hybrid  MSE=0.00640 MAE=0.0592 R2=0.6492 (MAE=1.491C)
+[   3764s] f1 s0 A Q4  classic MSE=0.00090 MAE=0.0217 R2=0.9506 (MAE=0.548C)
+[   3892s] f1 s0 A Q4  hybrid  MSE=0.00290 MAE=0.0435 R2=0.8408 (MAE=1.097C)
+[   4012s] f1 s0 B Q4  classic MSE=0.00106 MAE=0.0245 R2=0.9420 (MAE=0.617C)
+[   4179s] f1 s0 B Q4  hybrid  MSE=0.00104 MAE=0.0239 R2=0.9432 (MAE=0.602C)
+[   4336s] f1 s0 A Q6  classic MSE=0.00077 MAE=0.0199 R2=0.9578 (MAE=0.501C)
+[   4459s] f1 s0 A Q6  hybrid  MSE=0.00264 MAE=0.0403 R2=0.8552 (MAE=1.016C)
+[   4579s] f1 s0 B Q6  classic MSE=0.00121 MAE=0.0266 R2=0.9339 (MAE=0.670C)
+[   4871s] f1 s0 B Q6  hybrid  MSE=0.00083 MAE=0.0209 R2=0.9543 (MAE=0.527C)
+[   5038s] f1 s0 A Q10 classic MSE=0.00069 MAE=0.0194 R2=0.9620 (MAE=0.489C)
+[   5227s] f1 s0 A Q10 hybrid  MSE=0.00206 MAE=0.0360 R2=0.8868 (MAE=0.907C)
+[   5352s] f1 s0 B Q10 classic MSE=0.00111 MAE=0.0247 R2=0.9391 (MAE=0.623C)
+[   6089s] f1 s0 B Q10 hybrid  MSE=0.00079 MAE=0.0202 R2=0.9569 (MAE=0.510C)
+[fold2] train/val/test windows = 36727/5240/10501
+[   6244s] f2 s0 A Q2  classic MSE=0.01035 MAE=0.0854 R2=0.4672 (MAE=2.153C)
+[   6348s] f2 s0 A Q2  hybrid  MSE=0.01258 MAE=0.0835 R2=0.3526 (MAE=2.105C)
+[   6454s] f2 s0 B Q2  classic MSE=0.00776 MAE=0.0632 R2=0.6006 (MAE=1.593C)
+[   6568s] f2 s0 B Q2  hybrid  MSE=0.00751 MAE=0.0627 R2=0.6137 (MAE=1.580C)
+[   6725s] f2 s0 A Q4  classic MSE=0.00114 MAE=0.0250 R2=0.9411 (MAE=0.629C)
+[   6840s] f2 s0 A Q4  hybrid  MSE=0.00204 MAE=0.0356 R2=0.8952 (MAE=0.898C)
+[   6949s] f2 s0 B Q4  classic MSE=0.00133 MAE=0.0277 R2=0.9316 (MAE=0.698C)
+[   7106s] f2 s0 B Q4  hybrid  MSE=0.00112 MAE=0.0247 R2=0.9422 (MAE=0.622C)
+[   7262s] f2 s0 A Q6  classic MSE=0.00085 MAE=0.0213 R2=0.9565 (MAE=0.536C)
+[   7385s] f2 s0 A Q6  hybrid  MSE=0.00135 MAE=0.0283 R2=0.9307 (MAE=0.712C)
+[   7500s] f2 s0 B Q6  classic MSE=0.00121 MAE=0.0264 R2=0.9376 (MAE=0.665C)
+[   7762s] f2 s0 B Q6  hybrid  MSE=0.00087 MAE=0.0215 R2=0.9552 (MAE=0.542C)
+[   7918s] f2 s0 A Q10 classic MSE=0.00068 MAE=0.0185 R2=0.9650 (MAE=0.467C)
+[   8095s] f2 s0 A Q10 hybrid  MSE=0.00231 MAE=0.0383 R2=0.8813 (MAE=0.965C)
+[   8220s] f2 s0 B Q10 classic MSE=0.00127 MAE=0.0270 R2=0.9348 (MAE=0.681C)
+[   8946s] f2 s0 B Q10 hybrid  MSE=0.00090 MAE=0.0221 R2=0.9535 (MAE=0.557C)
+[fold3] train/val/test windows = 36727/5240/10501
+[   9103s] f3 s0 A Q2  classic MSE=0.00957 MAE=0.0710 R2=0.5654 (MAE=1.790C)
+[   9208s] f3 s0 A Q2  hybrid  MSE=0.01090 MAE=0.0760 R2=0.5053 (MAE=1.915C)
+[   9313s] f3 s0 B Q2  classic MSE=0.00988 MAE=0.0765 R2=0.5515 (MAE=1.929C)
+[   9428s] f3 s0 B Q2  hybrid  MSE=0.00975 MAE=0.0730 R2=0.5576 (MAE=1.839C)
+[   9587s] f3 s0 A Q4  classic MSE=0.00214 MAE=0.0357 R2=0.9029 (MAE=0.899C)
+[   9701s] f3 s0 A Q4  hybrid  MSE=0.00362 MAE=0.0447 R2=0.8358 (MAE=1.125C)
+[   9810s] f3 s0 B Q4  classic MSE=0.00198 MAE=0.0345 R2=0.9100 (MAE=0.869C)
+[   9968s] f3 s0 B Q4  hybrid  MSE=0.00168 MAE=0.0304 R2=0.9237 (MAE=0.767C)
+[  10125s] f3 s0 A Q6  classic MSE=0.00123 MAE=0.0257 R2=0.9440 (MAE=0.647C)
+[  10249s] f3 s0 A Q6  hybrid  MSE=0.00397 MAE=0.0492 R2=0.8197 (MAE=1.240C)
+[  10362s] f3 s0 B Q6  classic MSE=0.00151 MAE=0.0293 R2=0.9312 (MAE=0.738C)
+[  10616s] f3 s0 B Q6  hybrid  MSE=0.00137 MAE=0.0271 R2=0.9376 (MAE=0.683C)
+[  10770s] f3 s0 A Q10 classic MSE=0.00082 MAE=0.0204 R2=0.9628 (MAE=0.513C)
+[  10941s] f3 s0 A Q10 hybrid  MSE=0.00260 MAE=0.0390 R2=0.8818 (MAE=0.984C)
+[  11066s] f3 s0 B Q10 classic MSE=0.00154 MAE=0.0299 R2=0.9301 (MAE=0.753C)
+[  11785s] f3 s0 B Q10 hybrid  MSE=0.00115 MAE=0.0246 R2=0.9479 (MAE=0.621C)
+[fold4] train/val/test windows = 36762/5242/10504
+[  11941s] f4 s0 A Q2  classic MSE=0.01020 MAE=0.0764 R2=0.6041 (MAE=1.788C)
+[  12046s] f4 s0 A Q2  hybrid  MSE=0.01905 MAE=0.1056 R2=0.2604 (MAE=2.471C)
+[  12151s] f4 s0 B Q2  classic MSE=0.01109 MAE=0.0831 R2=0.5695 (MAE=1.945C)
+[  12264s] f4 s0 B Q2  hybrid  MSE=0.01054 MAE=0.0773 R2=0.5909 (MAE=1.810C)
+[  12419s] f4 s0 A Q4  classic MSE=0.00146 MAE=0.0280 R2=0.9431 (MAE=0.656C)
+[  12533s] f4 s0 A Q4  hybrid  MSE=0.00356 MAE=0.0441 R2=0.8620 (MAE=1.032C)
+[  12642s] f4 s0 B Q4  classic MSE=0.00167 MAE=0.0309 R2=0.9350 (MAE=0.724C)
+[  12797s] f4 s0 B Q4  hybrid  MSE=0.00201 MAE=0.0327 R2=0.9218 (MAE=0.764C)
+[  12952s] f4 s0 A Q6  classic MSE=0.00115 MAE=0.0241 R2=0.9554 (MAE=0.563C)
+[  13075s] f4 s0 A Q6  hybrid  MSE=0.00419 MAE=0.0474 R2=0.8374 (MAE=1.109C)
+[  13188s] f4 s0 B Q6  classic MSE=0.00192 MAE=0.0335 R2=0.9255 (MAE=0.784C)
+[  13446s] f4 s0 B Q6  hybrid  MSE=0.00185 MAE=0.0300 R2=0.9280 (MAE=0.702C)
+[  13601s] f4 s0 A Q10 classic MSE=0.00095 MAE=0.0221 R2=0.9631 (MAE=0.517C)
+[  13773s] f4 s0 A Q10 hybrid  MSE=0.00293 MAE=0.0410 R2=0.8864 (MAE=0.959C)
+[  13896s] f4 s0 B Q10 classic MSE=0.00130 MAE=0.0269 R2=0.9496 (MAE=0.629C)
+[  14610s] f4 s0 B Q10 hybrid  MSE=0.00184 MAE=0.0297 R2=0.9287 (MAE=0.695C)
+
+=== Trung vi tren cac fold (MSE/MAE/R2 tren du lieu chuan hoa; MAE_C do C) ===
+                                 MSE      MAE      R2   MAE_C
+scenario arch type                                           
+A        Q10  classic     0.00069248 0.019391 0.96308 0.48865
+              hybrid       0.0023061 0.038297 0.88638 0.95942
+         Q2   classic      0.0095733 0.071033 0.60408  1.7881
+              hybrid         0.01258 0.083451 0.37368  2.0696
+         Q4   classic       0.001144 0.024974 0.94313 0.62936
+              hybrid       0.0029036 0.043522 0.86197  1.0323
+         Q6   classic     0.00084577 0.021287 0.95648 0.53643
+              hybrid       0.0028403 0.040661 0.85518  1.0164
+B        Q10  classic      0.0012668 0.026862 0.93905 0.62856
+              hybrid      0.00090301 0.022094 0.95353 0.55678
+         Q2   classic      0.0077609 0.063229 0.60065  1.5934
+              hybrid        0.007507  0.06269 0.61371  1.5798
+         Q4   classic      0.0013298 0.027688 0.93501 0.69775
+              hybrid        0.001123 0.024664 0.94221 0.62152
+         Q6   classic      0.0012125 0.026576  0.9339 0.66972
+              hybrid      0.00087079 0.021502  0.9543 0.54186
+ref      -    AR(20)      0.00046583 0.014994 0.97787 0.37785
+              persistence  0.0010002 0.022663 0.94853 0.57112

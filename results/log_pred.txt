@@ -1,0 +1,13 @@
+52608 diem | w=20 | gap=20 | 5 folds | Nq=[10] | scenarios=['B'] | epochs=20 | lr=0.0005 | bs=32 | devices=[CpuDevice(id=0)]
+[fold2] train/val/test windows = 36727/5240/10501
+[     91s] f2 s0 B Q10 classic MSE=0.00130 MAE=0.0272 R2=0.9333 (MAE=0.686C)
+[   1521s] f2 s0 B Q10 hybrid  MSE=0.00095 MAE=0.0227 R2=0.9513 (MAE=0.571C)
+da luu pred_q10_pred_f2.npz: ['AR', 'B_Q10_classic', 'B_Q10_hybrid', 'persistence']
+
+=== Trung vi tren cac fold (MSE/MAE/R2 tren du lieu chuan hoa; MAE_C do C) ===
+                                 MSE      MAE      R2   MAE_C
+scenario arch type                                           
+B        Q10  classic       0.001297 0.027213 0.93326 0.68578
+              hybrid      0.00094719 0.022662 0.95126 0.57108
+ref      -    AR(20)      0.00046583 0.014994 0.97603 0.37785
+              persistence  0.0010002 0.022663 0.94853 0.57112

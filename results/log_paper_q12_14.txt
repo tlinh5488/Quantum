@@ -1,0 +1,36 @@
+52608 diem | w=20 | gap=20 | 5 folds | Nq=[12, 14] | scenarios=['A'] | epochs=20 | lr=0.0005 | bs=32 | devices=[CudaDevice(id=0)]
+[fold0] train/val/test windows = 36767/5240/10501
+[    177s] f0 s0 A Q12 classic MSE=0.00050 MAE=0.0170 R2=0.9759 (MAE=0.422C)
+[    413s] f0 s0 A Q12 hybrid  MSE=0.00162 MAE=0.0316 R2=0.9212 (MAE=0.784C)
+[    593s] f0 s0 A Q14 classic MSE=0.00066 MAE=0.0197 R2=0.9678 (MAE=0.488C)
+[   1161s] f0 s0 A Q14 hybrid  MSE=0.00131 MAE=0.0276 R2=0.9365 (MAE=0.684C)
+[fold1] train/val/test windows = 36727/5240/10501
+[   1337s] f1 s0 A Q12 classic MSE=0.00053 MAE=0.0170 R2=0.9709 (MAE=0.428C)
+[   1573s] f1 s0 A Q12 hybrid  MSE=0.00152 MAE=0.0301 R2=0.9168 (MAE=0.758C)
+[   1743s] f1 s0 A Q14 classic MSE=0.00055 MAE=0.0170 R2=0.9700 (MAE=0.429C)
+[   2297s] f1 s0 A Q14 hybrid  MSE=0.00142 MAE=0.0283 R2=0.9222 (MAE=0.712C)
+[fold2] train/val/test windows = 36727/5240/10501
+[   2504s] f2 s0 A Q12 classic MSE=0.00098 MAE=0.0240 R2=0.9497 (MAE=0.606C)
+[   2725s] f2 s0 A Q12 hybrid  MSE=0.00141 MAE=0.0286 R2=0.9274 (MAE=0.722C)
+[   2885s] f2 s0 A Q14 classic MSE=0.00075 MAE=0.0194 R2=0.9615 (MAE=0.490C)
+[   3436s] f2 s0 A Q14 hybrid  MSE=0.00231 MAE=0.0374 R2=0.8811 (MAE=0.944C)
+[fold3] train/val/test windows = 36727/5240/10501
+[   3608s] f3 s0 A Q12 classic MSE=0.00095 MAE=0.0221 R2=0.9570 (MAE=0.558C)
+[   3838s] f3 s0 A Q12 hybrid  MSE=0.00547 MAE=0.0564 R2=0.7517 (MAE=1.422C)
+[   4013s] f3 s0 A Q14 classic MSE=0.00084 MAE=0.0204 R2=0.9616 (MAE=0.515C)
+[   4571s] f3 s0 A Q14 hybrid  MSE=0.00199 MAE=0.0331 R2=0.9096 (MAE=0.834C)
+[fold4] train/val/test windows = 36762/5242/10504
+[   4744s] f4 s0 A Q12 classic MSE=0.00098 MAE=0.0223 R2=0.9621 (MAE=0.522C)
+[   4967s] f4 s0 A Q12 hybrid  MSE=0.00284 MAE=0.0382 R2=0.8897 (MAE=0.894C)
+[   5138s] f4 s0 A Q14 classic MSE=0.00086 MAE=0.0223 R2=0.9668 (MAE=0.521C)
+[   5701s] f4 s0 A Q14 hybrid  MSE=0.00252 MAE=0.0386 R2=0.9024 (MAE=0.903C)
+
+=== Trung vi tren cac fold (MSE/MAE/R2 tren du lieu chuan hoa; MAE_C do C) ===
+                                 MSE      MAE      R2   MAE_C
+scenario arch type                                           
+A        Q12  classic     0.00094666 0.022142 0.96206 0.52224
+              hybrid       0.0016239 0.031597 0.91675 0.78361
+         Q14  classic     0.00074756 0.019667 0.96677 0.48952
+              hybrid       0.0019919 0.033107 0.90958  0.8343
+ref      -    AR(20)      0.00046583 0.014994 0.97787 0.37785
+              persistence  0.0010002 0.022663 0.94853 0.57112
